@@ -1,4 +1,4 @@
-Welcome to the CSSLightBulb wiki!
+**Welcome to the CSSLightBulb wiki!**
 
 Create a light bulb with css with inspiration from Ellie (https://dev.to/elliehtml/realistic-css-art-hacks-27pk)
 
@@ -31,17 +31,17 @@ Create tasks.json
 
 create launch.json
 `{`
-    `// Use IntelliSense to learn about possible attributes.`
-    `// Hover to view descriptions of existing attributes.`
-    `// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387`
-    `"version": "0.2.0",`
-    `"configurations": [`
-        `{`
-            `"type": "chrome",`
-            `"request": "launch",`
-            `"name": "Launch Chrome",`
-            `"url": "http://localhost:8080",`
-            `"webRoot": "${workspaceFolder}"`
-        `}`
-    `]`
+    ``// Use IntelliSense to learn about possible attributes.``
+    ``// Hover to view descriptions of existing attributes.``
+    ``// For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387``
+    ``"version": "0.2.0",``
+    ``"configurations": [``
+        ``{``
+            ``"type": "chrome",``
+            ``"request": "launch",``
+            ``"name": "Launch Chrome",``
+            ``"url": "http://localhost:8080",``
+            ``"webRoot": "${workspaceFolder}"``
+        ``}``
+    ``]``
 `}`

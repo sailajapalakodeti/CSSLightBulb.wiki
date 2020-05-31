@@ -2,6 +2,8 @@
 
 Create a light bulb with css with inspiration from Ellie (https://dev.to/elliehtml/realistic-css-art-hacks-27pk)
 
+![Light bulb using css](https://github.com/sailajapalakodeti/CSSLightBulb/blob/master/LightBulb.png)
+
 **Resources used:**
 
 Simple shapes that can be made with CSS/one div
